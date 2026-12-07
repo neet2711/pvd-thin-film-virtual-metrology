@@ -1,0 +1,4 @@
+dataset_raw/
+results/*.pkl
+.ipynb_checkpoints/
+__pycache__/

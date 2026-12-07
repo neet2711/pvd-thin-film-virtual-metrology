@@ -1,0 +1,7 @@
+pair,mean,ci_low,ci_high
+lgbm - mean,-0.211,-0.314,-0.103
+lgbm - ridge,-0.267,-0.415,-0.118
+lgbm - rf,0.019,-0.015,0.049
+lgbm - xgb,0.008,-0.009,0.026
+rf - ridge,-0.286,-0.449,-0.129
+ridge - mean,0.057,-0.153,0.265
